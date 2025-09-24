@@ -1,0 +1,41 @@
+# Financial Platform - Terraform Variables Example
+# Copy this file to terraform.tfvars and customize the values
+
+# General Configuration
+project_name = "financial-platform"
+environment  = "prod"
+owner        = "financial-team"
+
+# AWS Configuration
+aws_region = "eu-west-1"
+
+# Kubernetes Configuration
+kubernetes_version = "1.28"
+
+# RDS Aurora Configuration
+aurora_engine_version = "15.4"
+aurora_instance_class = "db.serverless"
+
+# Kinesis Configuration
+kinesis_shard_count = 10
+
+# Monitoring Configuration
+log_retention_days = 30
+
+# Security Configuration
+enable_waf       = true
+enable_shield    = true
+enable_guardduty = true
+
+# Compliance Configuration
+enable_soc2_compliance  = true
+enable_pci_dss_compliance = true
+
+# Data Residency
+data_residency_region = "eu-west-1"
+
+# Performance Configuration
+target_concurrent_users        = 10000
+target_transactions_per_minute = 50000
+target_latency_ms             = 100
+
